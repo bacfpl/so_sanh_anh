@@ -1,0 +1,6 @@
+vcgencmd get_camera
+sudo raspi-config
+Picamera2.create_preview_configuration cấu hình xem trước
+Picamera2.create_still_configuration   cấu hình chụp
+create_video_configuration quay video
+cv2.SIFT tham so nfeatures,nOctaves,contrastThreshold,edgeThreshold,sigma
